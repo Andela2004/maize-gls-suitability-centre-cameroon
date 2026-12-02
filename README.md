@@ -1,2 +1,9 @@
-# maize-gls-suitability-centre-cameroon
-Climatic suitability for maize gray leaf spot in the Centre Region of Cameroon (QGIS)
+README.md
+maps/
+   rainfall_2023_centre.png
+   risk_map.png
+report/
+   QGIS_Maize_GLS_Portfolio_Project.pdf
+results/
+   GLS_risk_index_Centre.xlsx
+   rain_by_department_2023.xlsx
