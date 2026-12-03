@@ -2,7 +2,7 @@
 
 GIS project in QGIS that ranks the ten departments of the Centre Region of Cameroon by **relative climatic suitability for maize gray leaf spot** (GLS, caused in Africa by *Cercospora zeina*), using free climate data and published environmental conditions.
 
-**Full report:** [QGIS_Maize_GLS_Portfolio_Project.pdf](QGIS_Maize_GLS_Portfolio_Project .pdf)
+**Full report:** [QGIS_Maize_GLS_Portfolio_Project.pdf](QGIS_Maize_GLS_Portfolio_Project.pdf)
 
 > This is a map of climatic suitability, not of observed disease. It has not been validated against field observations.
 
